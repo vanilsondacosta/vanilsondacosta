@@ -2,9 +2,9 @@
 
 <img src="https://raw.githubusercontent.com/vanilsondacosta/vanilsondacosta/main/assets/profile-banner.svg" alt="Vanilson da Costa — Analista de Dados" width="100%" />
 
-# Olá, eu sou Vanilson da Costa 👋
+# Olá, eu sou Vanilson da Costa
 
-### 📊 Analista de Dados | Python · SQL · Visualização
+### Analista de Dados | Python · SQL · Visualização
 
 Transformo dados em informação clara para apoiar decisões melhores.
 
@@ -15,31 +15,31 @@ Transformo dados em informação clara para apoiar decisões melhores.
 
 ---
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
 Sou analista de dados e gosto de explorar bases, encontrar padrões e comunicar resultados de forma simples. Também desenvolvo projetos em Python e tecnologia, sempre buscando aprender e resolver problemas com dados.
 
-- 🔎 Análise exploratória, preparação e interpretação de dados
-- 📈 Visualização de dados e criação de indicadores
-- 🐍 Python para análise e automação
-- 🤝 Aberto a colaborações em projetos de dados
+- Análise exploratória, preparação e interpretação de dados
+- Visualização de dados e criação de indicadores
+- Python para análise e automação
+- Aberto a colaborações em projetos de dados
 
-## 🧰 Ferramentas e tecnologias
+## Ferramentas e tecnologias
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-6C4AB6?style=for-the-badge&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-8B5CF6?style=for-the-badge&logo=powerbi&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" width="64" height="64" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="SQL / PostgreSQL" width="64" height="64" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/pandas/150458" alt="Pandas" width="64" height="64" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/jupyter/F37626" alt="Jupyter" width="64" height="64" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/powerbi/F2C811" alt="Power BI" width="64" height="64" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/microsoftexcel/217346" alt="Microsoft Excel" width="64" height="64" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="64" height="64" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/git/F05032" alt="Git" width="64" height="64" />
 
 </div>
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 <div align="center">
 
@@ -52,7 +52,7 @@ Sou analista de dados e gosto de explorar bases, encontrar padrões e comunicar 
 
 </div>
 
-## 🐍 Atividade de contribuições
+## Atividade de contribuições
 
 <div align="center">
 
@@ -60,7 +60,7 @@ Sou analista de dados e gosto de explorar bases, encontrar padrões e comunicar 
 
 </div>
 
-## 📊 Estatísticas do GitHub
+## Estatísticas do GitHub
 
 <div align="center">
 
@@ -75,6 +75,6 @@ Sou analista de dados e gosto de explorar bases, encontrar padrões e comunicar 
 
 <div align="center">
 
-✨ Obrigado por visitar meu perfil! Vamos transformar dados em boas ideias. ✨
+Obrigado por visitar meu perfil! Vamos transformar dados em boas ideias.
 
 </div>
