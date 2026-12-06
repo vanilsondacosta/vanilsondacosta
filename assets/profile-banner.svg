@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Vanilson da Costa — Analista de Dados</title>
+  <desc id="desc">Banner abstrato em tons de roxo com pontos conectados, representando dados e análise.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171024"/>
+      <stop offset=".55" stop-color="#38205c"/>
+      <stop offset="1" stop-color="#7542a8"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#c4a1ff" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#c4a1ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="280" rx="24" fill="url(#bg)"/>
+  <circle cx="1030" cy="125" r="230" fill="url(#glow)"/>
+  <g fill="none" stroke="#d8b4fe" stroke-opacity=".36" stroke-width="2">
+    <path d="M760 205 840 150 920 172 1000 85 1090 115 1160 48"/>
+    <path d="M800 55 865 98 940 55 1020 145 1100 190 1170 155" stroke-opacity=".2"/>
+    <path d="M890 235 920 172 1000 220 1090 115 1150 240" stroke-opacity=".2"/>
+  </g>
+  <g fill="#e9d5ff">
+    <circle cx="760" cy="205" r="5"/><circle cx="840" cy="150" r="6"/>
+    <circle cx="920" cy="172" r="5"/><circle cx="1000" cy="85" r="7"/>
+    <circle cx="1090" cy="115" r="5"/><circle cx="1160" cy="48" r="6"/>
+    <circle cx="865" cy="98" r="4"/><circle cx="940" cy="55" r="5"/>
+    <circle cx="1020" cy="145" r="4"/><circle cx="1100" cy="190" r="6"/>
+  </g>
+  <g fill="#fff" opacity=".12">
+    <circle cx="690" cy="50" r="3"/><circle cx="735" cy="110" r="2"/><circle cx="820" cy="245" r="3"/>
+    <circle cx="1125" cy="70" r="2"/><circle cx="980" cy="250" r="2"/><circle cx="1160" cy="220" r="3"/>
+  </g>
+  <text x="72" y="112" fill="#e9d5ff" font-family="'Segoe UI',Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="4">DADOS • ANÁLISE • INSIGHTS</text>
+  <text x="68" y="174" fill="#fff" font-family="'Segoe UI',Arial,sans-serif" font-size="48" font-weight="700">Vanilson da Costa</text>
+  <text x="72" y="216" fill="#e9d5ff" font-family="'Segoe UI',Arial,sans-serif" font-size="22">Analista de Dados</text>
+</svg>
